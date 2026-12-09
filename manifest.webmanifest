@@ -2,7 +2,7 @@
     "id":  "./",
     "name":  "HIEP Apps – Tiện ích di động",
     "short_name":  "HIEP Apps",
-    "description":  "30 tien ich offline: PDF, ghi chu, gia dinh, cong viec, ky thuat va van ban",
+    "description":  "61 tien ich offline: PDF, tinh toan, van ban, so theo doi, da phuong tien",
     "start_url":  "./",
     "scope":  "./",
     "display":  "standalone",
